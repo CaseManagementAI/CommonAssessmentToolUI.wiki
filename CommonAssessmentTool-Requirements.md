@@ -22,12 +22,13 @@
 
 **Security and Privacy**
 
-Encryption of sensitive client data at rest and in transit.
+-Encryption of sensitive client data at rest and in transit.
+-Login Authorization
 
 **Scalability and Performance**
 
-The application should be able to handle a large volume of cases and data.
-Efficient data processing and model inference performance.
+-The application should be able to handle a large volume of cases and data.
+-Efficient data processing and model inference performance.
 
 
 **Availability and Reliability**
