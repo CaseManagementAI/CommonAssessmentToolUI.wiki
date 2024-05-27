@@ -2,6 +2,8 @@
 
 **The project's objective is to develop a cloud-based web application to assist employment service agency caseworkers. The application should predict the likelihood of return-to-work and make intervention recommendations for each case. It should include an interface that allows users to input client information manually or drop data files.**
 
+### Example web application: [_clearviction_](https://clearviction.org/) ([GitHub](https://github.com/clearviction-devs/clearviction-wa?tab=readme-ov-file))
+
 # Functional Requirements
 
 ### Case Management
@@ -42,4 +44,3 @@
 3. Comprehensive documentation and supporting files.
 
 
-### Example web application: [clearviction](https://clearviction.org/) ([GitHub](https://github.com/clearviction-devs/clearviction-wa?tab=readme-ov-file))
