@@ -42,4 +42,4 @@
 3. Comprehensive documentation and supporting files.
 
 
-## Example webapp: [clearviction](https://clearviction.org/)
+### Example web application: [clearviction](https://clearviction.org/) ([GitHub](https://github.com/clearviction-devs/clearviction-wa?tab=readme-ov-file))
