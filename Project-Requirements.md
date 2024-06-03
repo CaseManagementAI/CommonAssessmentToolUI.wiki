@@ -41,8 +41,7 @@
 **Usability and User Experience**
 
 1. Intuitive and user-friendly interface for caseworkers and clients.
-2. Users should have access to website from various devices.
-3. Responsive design for various devices and screen sizes.
-4. Comprehensive documentation and supporting files.
+2. Responsive design for various devices and screen sizes.
+3. Comprehensive documentation and supporting files.
 
 
