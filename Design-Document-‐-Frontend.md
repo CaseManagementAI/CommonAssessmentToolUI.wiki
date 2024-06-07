@@ -31,7 +31,7 @@ The application follows a modular structure, with components organized into sepa
 - **Linting and Formatting**: Consistent code style is enforced using ESLint and Prettier.
 
 ## 6. User Interface and Experience
-#### Example Interface: [_clearviction_](https://clearviction.org/) ([GitHub](https://github.com/clearviction-devs/clearviction-wa?tab=readme-ov-file))
+**Example Interface**: [_clearviction_](https://clearviction.org/) ([GitHub](https://github.com/clearviction-devs/clearviction-wa?tab=readme-ov-file))
 - **Intuitive and User-Friendly Interface**: The user interface is designed to be intuitive and easy to use, with clear navigation and well-organized components.
 - **Responsive Design**: The application is optimized for various devices and screen sizes, providing a consistent user experience across different platforms.
 - **Accessibility**: The application follows best practices for accessibility, ensuring compatibility with assistive technologies and adhering to WCAG guidelines.
