@@ -11,13 +11,12 @@ The Case Management AI project is a cloud-based web application designed to assi
 - **TypeScript/JavaScript**: The primary programming language used for the frontend application.
 - **HTML5/CSS**: A markup language for webpages and stylesheet for user interfaces.
 - **Material-UI**: A popular React UI framework for building responsive and accessible user interfaces.
-- **Jest and Enzyme**: Testing unit and integration testing frameworks.
 
 ## 4. Application Structure
 The application follows a modular structure, with components organized into separate folders based on functionality. The `src` directory contains the following main folders:
 
 - `components`: Reusable UI components (e.g., forms, tables, charts).
-- `pages`: Container components representing different pages/views of the application (e.g., case management, prediction system).
+- `pages`: Representing different pages/views of the application (e.g., home, case management, prediction system).
 - `services`: Utility functions and services for making API calls, data transformations, etc.
 - `store`: store configuration and state management.
 - `styles`: Global styles and theme definitions.
@@ -42,17 +41,8 @@ The application follows a modular structure, with components organized into sepa
 - **Authentication and Authorization**: The application implements a secure authentication and authorization system, with role-based access control for caseworkers and administrative users.
 - **Data Privacy**: The application adheres to relevant data privacy regulations and best practices, ensuring the protection of client information.
 
-## 8. Scalability and Performance
-- **Efficient Data Processing**: The frontend application is designed to handle large volumes of client data efficiently, leveraging techniques such as pagination, lazy loading, and data compression.
-- **Caching**: Caching mechanisms are implemented to improve performance and reduce redundant data fetching.
-- **Monitoring and Logging**: Comprehensive monitoring and logging systems are integrated to track application performance, identify bottlenecks, and facilitate debugging.
-
-## 9. Deployment and Hosting
+## 8. Deployment and Hosting
 - There will be two versions of the application: one for testing and one for actual use.
 - The frontend application will be deployed and hosted on a cloud platform, preferably via Amazon Web Services(AWS).
-
-## 10. Future Considerations
-- **Integration with External Systems**: Facilitate integration with other systems or services (e.g., government databases, third-party providers) as needed.
-- **Accessibility Enhancements**: Continuously improve the application's accessibility features to ensure compliance with the latest standards and guidelines.
 
 (❗️ p.s. This front-end design document should be updated as the project evolves or new requirements emerge.)
