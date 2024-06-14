@@ -10,10 +10,10 @@ The Case Management AI project is a cloud-based web application designed to assi
 - **React**: A JavaScript library/frame for building user interfaces.
 - **TypeScript/JavaScript**: The primary programming language used for the frontend application.
 - **HTML5/CSS**: A markup language for webpages and stylesheet for user interfaces.
-- **Material-UI**: A popular React UI framework for building responsive and accessible user interfaces.
 
 ## 4. Application Structure
-The application follows a modular structure, with components organized into separate folders based on functionality. The `src` directory contains the following main folders:
+The application follows a modular structure, with components organized into separate folders based on functionality. 
+The `src` directory should contain the following main folders:
 
 - `components`: Reusable UI components (e.g., forms, tables, charts).
 - `pages`: Representing different pages/views of the application (e.g., home, case management, prediction system).
@@ -24,17 +24,15 @@ The application follows a modular structure, with components organized into sepa
 
 ## 5. Design Patterns and Best Practices
 - **Component-Based Architecture**: The application is built by React's component-based architecture, promoting code reusability and modularity.
-- **Separation of Concerns**: Components are designed to have a single responsibility, separating presentational and container components.
+- **Single Responsibility**: Components are designed to have a single responsibility, separating presentational and container components.
 - **Responsive Design**: The application is designed to be responsive and accessible on different devices and screen sizes.
-- **Testing**: Unit and integration tests are written using Jest and Enzyme to ensure code quality and maintainability.
 - **Linting and Formatting**: Consistent code style is enforced using ESLint and Prettier.
 
 ## 6. User Interface and Experience
 **Example Interface**: [_clearviction_](https://clearviction.org/) ([GitHub](https://github.com/clearviction-devs/clearviction-wa?tab=readme-ov-file))
 - **Intuitive and User-Friendly Interface**: The user interface is designed to be intuitive and easy to use, with clear navigation and well-organized components.
 - **Responsive Design**: The application is optimized for various devices and screen sizes, providing a consistent user experience across different platforms.
-- **Accessibility**: The application follows best practices for accessibility, ensuring compatibility with assistive technologies and adhering to WCAG guidelines.
-- **Error Handling and Validation**: Proper error handling and validation mechanisms are implemented to provide a smooth user experience and prevent data entry errors.
+- **Error Handling and Validation**: error handling and validation mechanisms are implemented to provide a smooth user experience and prevent data entry errors.
 
 ## 7. Security and Privacy
 - **Encryption**: Sensitive client data is encrypted at rest and in transit using industry-standard encryption protocols.
