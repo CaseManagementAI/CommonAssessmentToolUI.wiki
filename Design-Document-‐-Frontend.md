@@ -13,7 +13,6 @@ The Case Management AI project is a cloud-based web application designed to assi
 
 ## 4. Application Structure
 The application follows a modular structure, with components organized into separate folders based on functionality. 
-The `src` directory should contain the following main folders:
 
 - `components`: Reusable UI components (e.g., forms, tables, charts).
 - `pages`: Representing different pages/views of the application (e.g., home, case management, prediction system).
