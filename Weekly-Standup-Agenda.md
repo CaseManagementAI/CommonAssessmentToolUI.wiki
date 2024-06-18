@@ -12,8 +12,7 @@
 * Demo
   * N/A
 * Retro
-  * What worked well? 
-  * What needs to improve?
+  * N/A
 * Planning this week's milestones
   * Complete write-up of User stories
   * Create tasks to complete user stories
