@@ -7,16 +7,19 @@
     * Interns get full breath-experience of developing and deploying professional-grade software through all stages of SDLC
     * Codebase produced for further development by students enrolled in CS5500 Fall 2024
 * Feedback on past week's milestones
-  * Backend Design Doc
-  * Frontend Design Doc
+  * Backend Design Doc: https://github.com/CaseManagementAI/CommonAssessmentTool/discussions/3
+  * Frontend Design Doc: https://github.com/CaseManagementAI/CommonAssessmentTool/discussions/4
 * Demo
   * N/A
 * Retro
   * N/A
-* Planning this week's milestones
-  * Complete write-up of User stories
-  * Create tasks to complete user stories
+* Focus of the Week
+  * Complete write-up of User stories by adding "Acceptance Criteria"
+    * Backend has already been started for you: https://github.com/CaseManagementAI/CommonAssessmentTool/wiki/User-Stories-%E2%80%90-Backend
+    * Frontend has already been started for you: https://github.com/CaseManagementAI/CommonAssessmentTool/wiki/User-Stories-%E2%80%90-Frontend
+  * Create tasks to complete user stories. (On GitHub, we create tasks by creating an "Issue" on the repo.
   * Start implementation/coding to complete user story
+  * Be prepared to demo next week
 
 # Agenda - 6/4/24
 
