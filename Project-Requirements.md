@@ -1,6 +1,6 @@
 # Project Overview
 
-**The project's objective is to develop a cloud-based web application to assist employment service agency caseworkers. The application should predict the likelihood of return-to-work and make intervention recommendations for each client's case. It should include an interface that allows users to input client information manually or drop data files.**
+**The project's objective is to develop a cloud-based web application that provides data-driven support to employment service agency caseworkers in Ontario, Canada. The application should leverage AI tools to predict the likelihood of return-to-work (RTW) for each client's case and make intervention recommendations based on the predicted probability. It should include an intuitive interface that allows users to input client information manually or upload data files in various formats.**
 
 ### Example web application: [_clearviction_](https://clearviction.org/) ([GitHub](https://github.com/clearviction-devs/clearviction-wa?tab=readme-ov-file))
 
@@ -14,10 +14,10 @@
 
 ### Prediction and Recommendation System
 
-1. The application should use machine learning models to predict the baseline likelihood of each client's ability to return-to-work.
+1. The application should use AI models to predict the baseline likelihood (probability) of each client's ability to return-to-work.
 2. Based on the prediction and case details, the system should recommend appropriate interventions or support services.
-3. The application should predict the client's ability to return to work after the suggested interventions are applied.
-4. The model should be continuously updated and improved using outcome data.
+3. The application should predict the client's ability to return to work after the suggested interventions are applied, demonstrating the impact of interventions on RTW probability.
+4. The model should be continuously updated and improved using outcome data, enabling the system to learn from previous experiences.
 
 
 # Non-Functional Requirements
@@ -25,7 +25,7 @@
 ### Security and Privacy
 
 1. Encryption of sensitive client data at rest and in transit.
-2. Login Authorization
+2. Login Authorization and access controls.
 
 ### Scalability and Performance
 
