@@ -21,6 +21,10 @@ The application follows a modular structure, with components organized into sepa
 - `styles`: Global styles and theme definitions.
 - `utils`: Shared utility functions.
 
+**- Software Architecture Diagram**
+
+<img src="https://github.com/CaseManagementAI/CommonAssessmentTool/assets/103229094/727808cc-ef27-43f1-b708-871a5f7a0592" width="500">
+
 ## 5. Design Patterns and Best Practices
 - **Component-Based Architecture**: The application is built by React's component-based architecture, promoting code reusability and modularity.
 - **Single Responsibility**: Components are designed to have a single responsibility, separating presentational and container components.
