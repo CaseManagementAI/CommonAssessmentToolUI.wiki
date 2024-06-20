@@ -8,7 +8,13 @@ The Case Management AI project is a cloud-based web application designed to assi
 
 ## 3. Technology Stack
 - **React**: A JavaScript library/frame for building user interfaces.
-- **TypeScript/JavaScript**: The primary programming language used for the frontend application.
+  * Pros: rich ecosystem, reusable components, works well with VScode IDE, the team is familiar with this framework.
+  * Cons: lack of structure, and frequent updates.
+  * Alternatives considered: Angular (more structured, but steeper learning curve), Vue.js (smaller footprint, but fewer resources).
+- **TypeScript/JavaScript**: The primary programming language used for the frontend application. TypeScript is a superset of JavaScript
+  * Pros: Static type-checking which can lead to more robust and reliable code. The team is willing to learn this language with strong JavaScript foundation.
+  * Cons: Additional learning curve.
+  * Alternatives: Pure JavaScript (more widely adopted, no type-checking).
 - **HTML5/CSS**: A markup language for webpages and stylesheet for user interfaces.
 
 ## 4. Application Structure
