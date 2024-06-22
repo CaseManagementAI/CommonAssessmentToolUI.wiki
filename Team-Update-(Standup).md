@@ -21,6 +21,7 @@ This page is dedicated for recording team updates to prepare for the weekly stan
     * Updated [Design Document - Frontend ](https://github.com/CaseManagementAI/CommonAssessmentTool/wiki/Design-Document-%E2%80%90-Frontend) based on the discussion on 6/17. Added diagram for the architecture and pros/cons of framework choices
     * Added a few more [Acceptance Criteria](https://github.com/CaseManagementAI/CommonAssessmentTool/wiki/User-Stories-%E2%80%90-Frontend) as high-level development targets
     * Reviewed Seattle Conviction codebase and a few Case Management AI projects by CS5500 students.
+    * Initiated the frontend codebase with React.js and Node.js
 * PM
   * Mark
     * Sent weekly email update to Jerrett
