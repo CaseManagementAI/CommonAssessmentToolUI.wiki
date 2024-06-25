@@ -7,8 +7,8 @@ This design document outlines the proposed design for the backend of the Case Ma
 The Case Management AI project is a cloud-based web application designed to assist caseworkers in managing client cases and providing personalized intervention ideas and support services. The backend application will provide case managers and clients with data storage, machine learning backed recommendations and the ability to design a custom recommendations based on the most accurate, up to date, data.
 
 ## 3. Technology & Architecture
-*Back End (API): Will handle the communication between the front end and the machine learning model. Will use the **Node** framework.
-*Machine Learning Model: This will be the core logic that processes data and returns results. Models will be created using RandomForest. RandomForest was chosen due to its ability to account for possible overfitting of the sample data, the databases used for the actual model will depend on our ability to gather data and track client outcomes.
+* Back End (API): Will handle the communication between the front end and the machine learning model. Will use the **Node** framework.
+* Machine Learning Model: This will be the core logic that processes data and returns results. Models will be created using RandomForest. RandomForest was chosen due to its ability to account for possible overfitting of the sample data, the databases used for the actual model will depend on our ability to gather data and track client outcomes.
 
 ## 4. Project Guidelines
 This project will be build modularly, with every feature that the user can access from the front end being connected to an API that will access the machine learning model that calculates the results. Each feature will have an accessible endpoint. We will work with Beam Group to determine what a useful result looks like, whether it is a certain result or a certain intervention. We will also track outcomes for clients.
