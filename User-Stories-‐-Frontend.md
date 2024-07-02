@@ -6,7 +6,7 @@ Acceptance Criteria:
 
 1. A form containing all the required client information (e.g. name, address, age, etc) that can easily be filled out by typing.
    1. The form should have clear labels and instructions for each field. 
-   1. Validation should be implemented to ensure that the entered data is in the correct format and that required fields are not left empty.
+   1. Validation should be implemented to ensure that the entered data is in the correct format and that required fields are not left empty. (Provide guidance on how to resolve common errors.)
    1. The form should be responsive and optimized for different screen sizes and devices.
 
 1. A results page showing the Return-to-work probability and intervention recommendations.
@@ -20,10 +20,6 @@ Acceptance Criteria:
    1. Display a loading animation while the form is being submitted and the AI model is processing the data.
    1. The loading animation should be visually appealing and consistent with the overall design of the application.
    1. The loading page should provide a cancel or async button in the case of the longtime running of the AI model
-
-1. Error handling:
-   1. Display clear and user-friendly error messages if there are issues with form submission or data processing.
-   1. Provide guidance on how to resolve common errors.
 
 1. Navigation:
    1. Include a clear way to navigate back to the form from the results page.
