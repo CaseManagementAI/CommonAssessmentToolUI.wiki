@@ -29,7 +29,9 @@ The application follows a modular structure, with components organized into sepa
 
 **- Software Architecture Diagram**
 
-<img src="https://github.com/CaseManagementAI/CommonAssessmentTool/assets/103229094/727808cc-ef27-43f1-b708-871a5f7a0592" width="500">
+<img src="https://github.com/CaseManagementAI/CommonAssessmentToolUI/assets/103229094/7d36e437-4f49-41a9-a707-7e96a056ce4a" width="500">
+
+* [Lucid Chart](https://lucid.app/documents#/documents?folder_id=recent)
 
 ## 5. Design Patterns and Best Practices
 - **Component-Based Architecture**: The application is built by React's component-based architecture, promoting code reusability and modularity.
