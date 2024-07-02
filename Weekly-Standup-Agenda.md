@@ -1,3 +1,10 @@
+# Agenda - 7/1/24
+
+* Demo
+* Focus of the Week
+  * Start development phase
+
+
 # Agenda - 6/24/24
 
 * Review [SDLC](https://lucid.app/lucidspark/9d5a2e63-ba86-4de7-a9f1-14c5c91de341/edit?viewport_loc=-1983%2C-19%2C2247%2C1252%2C0_0&invitationId=inv_0a9d7ba2-4864-4018-a146-5a77c7dec769)
