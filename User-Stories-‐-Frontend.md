@@ -16,7 +16,4 @@ Acceptance Criteria:
    1. Display a graph(or other visualization form) to show the differences in RTW probability before and after each intervention.
    1. A button to save the current RTW and recommendation results as a comprehensive report in a specific format(ex. CSV, PNG).
 
-## non-functional
-1. An alternative to the form would be to upload a file formatted in a specific structure and format(ex. CSV, JSON).
-   1. Implement file validation to ensure the uploaded file is in the correct format and contains the necessary data.
-   1. Display appropriate error messages if the file is invalid or cannot be processed.
+
